@@ -39,7 +39,7 @@ Here are some of the projects I've been working on:
 
 - **Telegram**: [Xbyit](https://t.me/xbyit)
 - **Twitter**: [@xbyit](https://x.com/xbyit?t=L4wljx1d_HaM1nh4h4Mulw&s=09)
-- **Personal Website**: [Not found](link-to-website)
+- **Personal Website**: [xbyit](https://xbyit.github.io/simpel-potfolio/index)
 
 ## GitHub Stats
 
